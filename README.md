@@ -17,9 +17,21 @@
 
 ---
 
-## Cách chạy trên Linux / Ubuntu (hoặc WSL2)
+## Cách chạy nhanh bằng 1 lệnh duy nhất (Khuyên dùng)
 
-Copy toàn bộ thư mục `linux_project` sang Linux (ví dụ `~/linux_project`), sau đó chạy lần lượt:
+```bash
+git clone https://github.com/dung241106/linux_drone_project.git ~/linux_project
+cd ~/linux_project
+chmod +x run_all.sh
+./run_all.sh --setup
+```
+Lần sau chỉ cần chạy `./run_all.sh` (mở trình duyệt tại **http://localhost:8000**, bấm `Ctrl+C` để tắt sạch toàn bộ).
+- Nếu không cần mở cửa sổ 3D Gazebo: `./run_all.sh --no-gui`
+- Nếu workspace `px4_msgs` nằm ở thư mục riêng: `PX4_ROS_WS=~/my_ws ./run_all.sh`
+
+---
+
+## Cách chạy thủ công từng cửa sổ (khi cần debug riêng)
 
 ### Bước 0: Chuẩn bị world & gói hàng 1 kg (chạy 1 lần)
 ```bash

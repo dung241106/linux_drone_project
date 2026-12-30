@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.bak
+*.goc
+*.png
+flight_logs/
+.DS_Store
